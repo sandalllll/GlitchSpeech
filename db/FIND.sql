@@ -1,0 +1,1 @@
+﻿SELECT pass_hash FROM users WHERE name LIKE 'LeshaD'

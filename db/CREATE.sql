@@ -1,0 +1,5 @@
+﻿CREATE TABLE IF NOT EXISTS users
+(
+  name VARCHAR(32) PRIMARY KEY,
+  pass_hash VARCHAR(128) NOT NULL
+)

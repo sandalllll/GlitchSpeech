@@ -1,0 +1,1 @@
+﻿INSERT INTO users (name, pass_hash) VALUES ('LeshaD','??????')
